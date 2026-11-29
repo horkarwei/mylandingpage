@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hor Kar Wei, Recruiter</title>
+<meta name="description" content="Kar Wei is a trusted recruitment partner for Penang and Kuala Lumpur employers. Recruitment Consultant at Nala Groups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+/*
+  One colour family: deep jade to pale mint, with a single warm brass for small highlights.
+  Three voices: Young Serif (sturdy headings), Instrument Serif italic (warm second lines),
+  Hanken Grotesk (everything you read or click).
+  Interest comes from things tied to the work: a Penang to KL route, icon tiles, floating fact chips.
+*/
+:root {
+  --paper: #f3f6f4;
+  --surface: #ffffff;
+  --ink: #12302b;
+  --soft: #4f6661;
+  --rule: #d3e0db;
+  --jade-900: #23695b;
+  --jade-700: #1d6457;
+  --jade-500: #2f8f7a;
+  --mint: #dcefe7;
+  --mint-2: #eaf5f0;
+  --brass: #c49a3a;
+  --on-dark: #eef6f2;
+  --wa: #128c4a;
+  --display: "Young Serif", Georgia, serif;
+  --accent: "Instrument Serif", Georgia, serif;
+  --sans: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;
+}
+/* Always light, by request: no dark backgrounds even when the device is in dark mode. */
+:root { color-scheme: light; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.12; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 6px; }
+.ic { width: 1.25em; height: 1.25em; flex: none; }
+
+.wrap { max-width: 70rem; margin: 0 auto; padding-inline: max(16px, 4vw); }
+@media (min-width: 1200px) { .wrap { padding-inline: 2.5rem; } }
+
+/* italic second voice */
+.say { font-family: var(--accent); font-style: italic; font-weight: 400; color: var(--jade-700); }
+
+/* ---------- top ---------- */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.25rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; }
+.mono-mark { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--jade-900); color: var(--on-dark); display: grid; place-items: center; font: 400 1rem/1 var(--display); }
+.brand b { font: 400 1.15rem/1.1 var(--display); display: block; }
+.brand small { font-size: .85rem; color: var(--soft); }
+
+/* ---------- buttons ---------- */
+.btn { display: inline-flex; align-items: center; gap: .55rem; padding: .9rem 1.35rem; border-radius: 999px; border: 2px solid transparent; font: 700 1rem/1 var(--sans); text-decoration: none; cursor: pointer; }
+.btn-wa { background: var(--wa); color: #fff; }
+.btn-wa:hover { filter: brightness(1.08); }
+.btn-line { border-color: var(--ink); color: var(--ink); }
+.btn-line:hover { background: var(--ink); color: var(--paper); }
+.btn-sm { padding: .6rem 1rem; font-size: .92rem; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .95fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3.5rem, 7vw, 6rem); }
+.hello { display: inline-flex; align-items: center; gap: .6rem; font-weight: 500; color: var(--soft); margin-bottom: 1.25rem; }
+.wave { width: 2rem; height: 2rem; border-radius: 50%; background: var(--mint); color: var(--jade-700); display: grid; place-items: center; }
+.wave .ic { width: 1.1rem; height: 1.1rem; }
+.hero h1 { font-size: clamp(2.5rem, 5.8vw, 4.6rem); line-height: 1.02; letter-spacing: -.01em; }
+.hero h1 .say { display: block; font-size: .78em; line-height: 1.1; margin-top: .35rem; }
+.hero .sub { font-size: 1.15rem; color: var(--soft); max-width: 31rem; margin: 1.5rem 0 2rem; }
+.hero .btns { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* portrait with floating fact chips */
+.portrait { position: relative; max-width: 22rem; width: 100%; justify-self: center; margin-block: 1rem 2rem; }
+.portrait .backdrop { position: absolute; inset: -1.2rem -1.2rem 2.5rem; border-radius: 999px 999px 28px 28px; background: var(--mint); }
+.portrait .ring { position: absolute; right: -2.5rem; top: -1.8rem; width: 6.5rem; height: 6.5rem; color: var(--brass); }
+.portrait img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 999px 999px 22px 22px; background: var(--surface); }
+.chip { position: absolute; display: flex; align-items: center; gap: .6rem; background: var(--surface); color: var(--ink); border: 1px solid var(--rule); border-radius: 14px; padding: .6rem .85rem .6rem .6rem; box-shadow: 0 12px 28px -14px rgba(14, 59, 53, .45); font-size: .9rem; line-height: 1.25; max-width: 15rem; }
+.chip .tile { width: 2.2rem; height: 2.2rem; border-radius: 10px; display: grid; place-items: center; background: var(--jade-900); color: var(--on-dark); flex: none; }
+.chip strong { display: block; font-weight: 700; }
+.chip span { color: var(--soft); }
+.chip.c1 { left: -3.25rem; top: -.5rem; }
+.chip.c2 { right: -3rem; top: 52%; }
+.chip.c3 { left: -1.5rem; bottom: -1.5rem; }
+.chip.c1 .tile { background: var(--brass); color: #2a1f05; }
+
+/* ---------- sections ---------- */
+section { padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+.head { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 2.5rem; }
+.head .badge { width: 3rem; height: 3rem; border-radius: 14px; background: var(--mint); color: var(--jade-700); display: grid; place-items: center; flex: none; }
+.head .badge .ic { width: 1.5rem; height: 1.5rem; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
+h2 .say { display: block; font-size: .8em; margin-top: .2rem; }
+
+/* about */
+.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.about-body { display: grid; gap: 1.25rem; font-size: 1.15rem; max-width: 36rem; }
+.quote { position: relative; background: var(--mint-2); border-radius: 18px; padding: 1.5rem 1.5rem 1.5rem 4.25rem; font: italic 400 1.55rem/1.3 var(--accent); color: var(--jade-900); }
+.quote svg { position: absolute; left: 1.25rem; top: 1.4rem; width: 2rem; height: 2rem; color: var(--brass); }
+
+/* record band with Penang to KL route */
+.band { background: var(--jade-900); color: var(--on-dark); position: relative; overflow: hidden; }
+.band .wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding-block: clamp(3.5rem, 7vw, 5rem); }
+.band .since { display: inline-flex; align-items: center; gap: .5rem; color: #cfe5dc; margin-bottom: 1rem; }
+.band .since .ic { color: var(--brass); }
+.band h2 { font-size: clamp(2rem, 4.4vw, 3.3rem); max-width: 18ch; }
+.band h2 .say { color: #9fd9c5; }
+.band p { margin-top: 1.25rem; max-width: 34rem; color: #cfe5dc; font-size: 1.1rem; }
+.band .wrap { grid-template-columns: minmax(0, 1fr); }
+.route { display: block; width: 100%; max-width: 26rem; margin-top: 2.5rem; overflow: visible; }
+.route .trail { fill: none; stroke: var(--jade-500); stroke-width: 2.5; stroke-dasharray: 2 9; stroke-linecap: round; }
+.route .pin { color: var(--jade-700); }
+.route .pin circle { fill: var(--mint); }
+.route text { font: italic 400 21px var(--accent); fill: var(--ink); }
+
+/* figures */
+.figures { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.figures li { background: var(--surface); border: 1px solid var(--rule); border-radius: 20px; padding: 1.4rem; display: grid; gap: .5rem; align-content: start; }
+.figures .ic { width: 1.6rem; height: 1.6rem; color: var(--jade-500); margin-bottom: .4rem; }
+.figures b { font: 400 clamp(2.1rem, 4vw, 2.9rem)/1 var(--display); color: var(--ink); }
+.figures span { color: var(--soft); }
+.promise { margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; font-size: 1.1rem; }
+.promise p { max-width: 36rem; }
+.promise a { display: inline-flex; align-items: center; gap: .4rem; font-weight: 700; color: var(--jade-700); text-underline-offset: 3px; }
+
+/* services */
+.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.service { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: 1.1rem; padding: 1.5rem; border-radius: 20px; background: var(--mint-2); }
+.service .tile { width: 3.25rem; height: 3.25rem; border-radius: 14px; background: var(--jade-900); color: var(--on-dark); display: grid; place-items: center; }
+.service .tile .ic { width: 1.5rem; height: 1.5rem; }
+.service h3 { font-size: 1.3rem; margin-bottom: .3rem; }
+.service p { color: var(--soft); }
+
+/* steps: a real sequence */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; position: relative; }
+.steps li { position: relative; display: grid; gap: .5rem; align-content: start; }
+.step-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+.step-top .n { width: 3.25rem; height: 3.25rem; border-radius: 50%; border: 2px solid var(--jade-700); color: var(--jade-700); display: grid; place-items: center; font: italic 400 1.6rem/1 var(--accent); background: var(--paper); position: relative; z-index: 1; }
+.step-top .ic { width: 1.5rem; height: 1.5rem; color: var(--brass); }
+.steps li:not(:last-child)::after { content: ""; position: absolute; top: 1.6rem; left: 5.5rem; right: -1.5rem; border-top: 2px dashed var(--rule); }
+.steps h3 { font-size: 1.3rem; }
+.steps p { color: var(--soft); }
+
+/* seekers */
+.seekers { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 24px; padding: clamp(1.5rem, 4vw, 2.25rem); }
+.seekers .tile { width: 4rem; height: 4rem; border-radius: 18px; background: var(--brass); color: #2a1f05; display: grid; place-items: center; }
+.seekers .tile .ic { width: 1.8rem; height: 1.8rem; }
+.seekers { border: 2px dashed var(--brass); background: var(--surface); }
+.seekers .for-who { display: inline-block; font: italic 400 1.35rem/1.2 var(--accent); color: var(--brass); margin-bottom: .35rem; }
+.seekers .for-who { color: #8a6a1f; }
+.seekers h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: .3rem; }
+.seekers p { color: var(--soft); }
+
+/* contact */
+.contact-card { background: var(--jade-900); color: var(--on-dark); border-radius: 28px; padding: clamp(1.75rem, 5vw, 3.5rem); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 5vw, 3.5rem); align-items: start; }
+.contact-card h2 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); margin-bottom: 1.5rem; }
+.contact-card h2 .say { color: #9fd9c5; }
+.ways { margin: 0; display: grid; gap: .75rem; }
+.way { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) auto; align-items: center; gap: .9rem; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: .85rem 1rem; }
+.way .tile { width: 2.75rem; height: 2.75rem; border-radius: 12px; background: rgba(255,255,255,.1); color: #9fd9c5; display: grid; place-items: center; }
+.way dt { font-size: .85rem; color: #b9d6cb; }
+.way dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.copy, .way a.go { font: 600 .88rem/1 var(--sans); padding: .55rem .9rem; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.3); background: transparent; color: var(--on-dark); cursor: pointer; text-decoration: none; white-space: nowrap; }
+.copy:hover, .way a.go:hover { background: rgba(255,255,255,.12); }
+
+footer { padding-block: 2rem 3rem; color: var(--soft); font-size: .92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
+
+
+/* ================= effects ================= */
+
+/* highlighter marks on key phrases; they sweep in when revealed */
+mark.hl {
+  color: inherit; padding: 0 .12em; border-radius: .2em;
+  background: linear-gradient(transparent 55%, color-mix(in srgb, var(--brass) 45%, transparent) 55%) no-repeat 0 0 / 0% 100%;
+  transition: background-size 1s cubic-bezier(.2,.7,.2,1) .3s;
+}
+mark.hl.on-dark { background-image: linear-gradient(transparent 55%, rgba(224, 187, 98, .45) 55%); color: #fff; }
+.in mark.hl { background-size: 100% 100%; }
+.hero mark.hl { animation: sweep 1s cubic-bezier(.2,.7,.2,1) .8s both; }
+@keyframes sweep { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+
+/* fact tags: same place, now gently float after they appear */
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes bob { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+.chip { animation: rise .6s cubic-bezier(.2,.7,.2,1) both, bob 5s ease-in-out 1.4s infinite alternate; }
+.chip.c1 { animation-delay: .35s, 1.4s; } .chip.c2 { animation-delay: .5s, 2s; } .chip.c3 { animation-delay: .65s, 1.7s; }
+
+/* new rotating seal overlapping the portrait's bottom-right corner */
+.seal { position: absolute; right: -2.25rem; bottom: -2.75rem; width: 7rem; height: 7rem; z-index: 3; filter: drop-shadow(0 10px 18px rgba(14,59,53,.25)); }
+.seal .disc { fill: var(--brass); }
+.seal .ring-text { animation: spin 22s linear infinite; transform-origin: 60px 60px; }
+.seal text { font: 600 10px var(--sans); fill: #2a1f05; }
+.seal .mid { color: #2a1f05; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* big soft blob behind the hero text */
+.hero::before {
+  content: ""; position: absolute; z-index: -1; left: -12rem; top: -6rem; width: 34rem; height: 34rem; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--mint) 90%, transparent) 0%, transparent 70%);
+}
+main { position: relative; z-index: 0; }
+
+/* outlined year as texture inside the band */
+.band::after { /* big outlined numerals as texture */
+  content: "2024"; position: absolute; right: -1rem; bottom: -3.5rem; font: 400 clamp(8rem, 20vw, 16rem)/1 var(--display);
+  color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.18); pointer-events: none;
+}
+
+/* stat cards and services lift on hover */
+.figures li, .service { transition: transform .25s ease, box-shadow .25s ease; }
+.figures li:hover, .service:hover, .js .figures li.in:hover, .js .service.in:hover { transform: translateY(-6px); box-shadow: 0 18px 34px -20px rgba(14,59,53,.5); }
+.service .tile { transition: transform .3s ease; }
+.service:hover .tile { transform: rotate(-10deg) scale(1.06); }
+
+/* steps: number fills on hover */
+.steps li:hover .n { background: var(--jade-700); color: #fff; }
+.step-top .n { transition: background-color .2s ease, color .2s ease; }
+
+/* contact card gets an offset mint block behind it */
+.contact-card { position: relative; }
+.contact-card::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--mint); transform: translate(14px, 14px) rotate(1deg); }
+
+/* scroll reveal (only when JS runs) */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+.js .reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .chip, .seal .ring-text { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  mark.hl, .hero mark.hl { transition: none; animation: none; background-size: 100% 100%; }
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .portrait { max-width: 19rem; margin-top: 2rem; }
+  .about, .band .wrap, .contact-card { grid-template-columns: minmax(0, 1fr); }
+  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services { grid-template-columns: minmax(0, 1fr); }
+  .seal { right: -1rem; width: 6rem; height: 6rem; }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .steps li:not(:last-child)::after { display: none; }
+  .seekers { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+}
+@media (max-width: 560px) {
+  .top .btn { display: none; }
+  .chip { font-size: .82rem; max-width: 12.5rem; }
+  .chip.c1 { left: -.75rem; top: -1rem; }
+  .chip.c2 { right: -.75rem; top: 50%; }
+  .chip.c3 { left: -.5rem; }
+  .portrait .ring { right: -1rem; }
+  .way { grid-template-columns: 2.75rem minmax(0, 1fr); }
+  .way .act { grid-column: 2; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4v-11Z"/></symbol>
+  <g id="s" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></g>
+  <symbol id="i-hand-wave" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12m0-1.5v-6a1.5 1.5 0 0 1 3 0V12m0-5.5a1.5 1.5 0 0 1 3 0V13m0-3.5a1.5 1.5 0 0 1 3 0V15a7 7 0 0 1-7 7h-1.5a6 6 0 0 1-4.6-2.2L3.3 16a1.6 1.6 0 0 1 2.4-2L8 16"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18.5 3v4.2h-4.2M5.5 21v-4.2h4.2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20h16M7 16v-4M12 16V8M17 16V5"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m11 17 2 2a1.4 1.4 0 0 0 2-2m-2-2 2.5 2.5a1.4 1.4 0 0 0 2-2L14 12m-3-3 3 3 2.5-2.5L20 13l2-2-6-6-3 3-1.5-1.5L8 10m-6 1 6 6 1.5-1.5M5 8 2 11"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a1 1 0 0 1 1-1Zm5 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Zm0-8.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm9 3-4-4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm-1 5h16M8 3v4m8-4v4"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16m0-11h4a1 1 0 0 1 1 1v10M2 21h20M8 8h3m-3 4h3m-3 4h3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9a6 6 0 0 1 12 0m1-9a3 3 0 1 0-1-5.8M21 20a5 5 0 0 0-4-4.9"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-3.5-7a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8Zm-12-6h8m-8 4h5"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m4 7 1.5 1.5L8 6m-4 7 1.5 1.5L8 12m-4 7 1.5 1.5L8 18m4-10h8m-8 6h8m-8 6h8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-4-9 3 3 5-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm-1 1 9 6 9-6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M4 18v-5.5C4 8.4 6.2 6 10 5.5v2.6c-2 .5-3 1.7-3.2 3.9H10V18H4Zm10 0v-5.5c0-4.1 2.2-6.5 6-7v2.6c-2 .5-3 1.7-3.2 3.9H20V18h-6Z"/></symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top"><span class="mono-mark" aria-hidden="true">KW</span><span><b>Hor Kar Wei</b><small>Recruitment Consultant, Nala Groups</small></span></a>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/60173155097?text=Hi%20Kar%20Wei%2C%20I%27d%20like%20to%20discuss%20a%20hiring%20need." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp me</a>
+  </header>
+</div>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="hello"><span class="wave" aria-hidden="true"><svg class="ic"><use href="#i-hand-wave"/></svg></span>Hi, I'm Kar Wei, Recruitment Consultant at Nala Groups.</p>
+        <h1>Your trusted recruitment partner <span class="say">for Penang and Kuala Lumpur employers.</span></h1>
+        <p class="sub">From your first hiring brief to the signed offer, I find, screen and place <mark class="hl">the people your team needs.</mark></p>
+        <div class="btns">
+          <a class="btn btn-wa" href="https://wa.me/60173155097?text=Hi%20Kar%20Wei%2C%20I%27d%20like%20to%20discuss%20a%20hiring%20need." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Tell me about your role</a>
+          <a class="btn btn-line" href="#contact">See all contacts</a>
+        </div>
+        <svg class="route" viewBox="0 0 420 96" role="img" aria-label="Serving employers in Penang and Kuala Lumpur">
+          <path class="trail" d="M44 40 C 130 -6, 200 86, 290 40 S 360 30, 376 40"/>
+          <g class="pin" transform="translate(26 14)"><circle cx="18" cy="22" r="20"/><svg width="36" height="36" x="0" y="4"><use href="#i-pin"/></svg></g>
+          <g class="pin" transform="translate(358 14)"><circle cx="18" cy="22" r="20"/><svg width="36" height="36" x="0" y="4"><use href="#i-pin"/></svg></g>
+          <text x="44" y="86" text-anchor="middle">Penang</text>
+          <text x="376" y="86" text-anchor="middle">Kuala Lumpur</text>
+        </svg>
+      </div>
+
+      <figure class="portrait" aria-label="Hor Kar Wei">
+        <span class="backdrop" aria-hidden="true"></span>
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><circle cx="10" cy="10" r="3"/><circle cx="30" cy="10" r="3"/><circle cx="50" cy="10" r="3"/><circle cx="70" cy="10" r="3"/><circle cx="10" cy="30" r="3"/><circle cx="30" cy="30" r="3"/><circle cx="50" cy="30" r="3"/><circle cx="70" cy="30" r="3"/><circle cx="10" cy="50" r="3"/><circle cx="30" cy="50" r="3"/><circle cx="50" cy="50" r="3"/><circle cx="70" cy="50" r="3"/></g></svg>
+        <img src="kar-wei.webp" alt="Portrait of Hor Kar Wei" width="1898" height="2000">
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="disc" cx="60" cy="60" r="58"/>
+          <circle cx="60" cy="60" r="34" fill="none" stroke="#2a1f05" stroke-opacity=".25"/>
+          <g class="ring-text">
+            <path id="seal-path" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0" fill="none"/>
+            <text><textPath href="#seal-path" textLength="285" lengthAdjust="spacing">Trusted partner ✦ Penang ✦ Kuala Lumpur ✦</textPath></text>
+          </g>
+          <svg class="mid" x="44" y="44" width="32" height="32"><use href="#i-hand"/></svg>
+        </svg>
+        <div class="chip c1"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></span><span><strong>4 years</strong><span>in local recruitment</span></span></div>
+        <div class="chip c2"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-brief"/></svg></span><span><strong>White-collar</strong><span>sourcing specialist</span></span></div>
+        <div class="chip c3"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><span><strong>Penang &amp; KL</strong><span>employers</span></span></div>
+      </figure>
+    </div>
+  </div>
+
+  <section aria-labelledby="about-h">
+    <div class="wrap about">
+      <div class="head">
+        <span class="badge" aria-hidden="true"><svg class="ic"><use href="#i-person"/></svg></span>
+        <h2 id="about-h">Both sides of hiring, <span class="say">one person.</span></h2>
+      </div>
+      <div class="about-body">
+        <p>For 4 years at Nala Groups, I've worked on both sides of hiring: finding the right candidates and partnering closely with employers. I specialize in <mark class="hl">sourcing white-collar talent</mark>, and I handle every step myself, from understanding your hiring needs to negotiating the final offer.</p>
+        <p class="quote"><svg aria-hidden="true"><use href="#i-quote"/></svg>I know what makes a hire work, because I've done every step of it myself.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" role="region" aria-labelledby="record-h">
+    <div class="wrap">
+      <div>
+        <p class="since"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Every year since 2024</p>
+        <h2 id="record-h">Grateful for every employer <span class="say">who chose to work with me.</span></h2>
+        <p>Since 2024, I've been fortunate to welcome the most new clients at Nala Groups each year. I owe that to <mark class="hl on-dark">the employers who trusted me</mark>, and I work hard to keep earning it.</p>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="company-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="badge" aria-hidden="true"><svg class="ic"><use href="#i-building"/></svg></span>
+        <h2 id="company-h">Backed by Nala Groups, <span class="say">over 10 years in recruitment.</span></h2>
+      </div>
+      <ul class="figures">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><b>10+</b><span>years in the recruitment industry</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg><b>500+</b><span>companies served</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><b>4,000+</b><span>job seekers placed into jobs</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg><b>98%</b><span>customer satisfaction</span></li>
+      </ul>
+      <div class="promise">
+        <p>We promise to find you the most suitable candidates, <mark class="hl">as quickly as possible.</mark></p>
+        <a href="https://www.nalagroups.com" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>Visit nalagroups.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="help-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="badge" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+        <h2 id="help-h">What you get <span class="say">when you work with me.</span></h2>
+      </div>
+      <div class="services">
+        <div class="service"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-search"/></svg></span><div><h3>White-collar sourcing</h3><p>Professionals for office, management and specialist roles, found and screened for you.</p></div></div>
+        <div class="service"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-cycle"/></svg></span><div><h3>End-to-end recruitment</h3><p>The full cycle: hiring brief, sourcing, screening, interviews, offer and onboarding.</p></div></div>
+        <div class="service"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-chart"/></svg></span><div><h3>Market insight</h3><p>Salary benchmarks and hiring trends, so your offers attract the right candidates.</p></div></div>
+        <div class="service"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-hand"/></svg></span><div><h3>Offer negotiation</h3><p>I help agree the salary and offer, so candidates accept and stay. You keep one point of contact throughout.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head">
+        <span class="badge" aria-hidden="true"><svg class="ic"><use href="#i-list"/></svg></span>
+        <h2 id="how-h">Three steps <span class="say">to your next hire.</span></h2>
+      </div>
+      <ol class="steps">
+        <li><div class="step-top"><span class="n">1</span><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></div><h3>Tell me what you need</h3><p>A quick call or WhatsApp about the role.</p></li>
+        <li><div class="step-top"><span class="n">2</span><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg></div><h3>I shortlist candidates</h3><p>You receive screened candidates who match your requirements.</p></li>
+        <li><div class="step-top"><span class="n">3</span><svg class="ic" aria-hidden="true"><use href="#i-hand"/></svg></div><h3>You hire with confidence</h3><p>I coordinate interviews and offers through to the start date.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="seek-h">
+    <div class="wrap">
+      <div class="seekers">
+        <span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-brief"/></svg></span>
+        <div>
+          <p class="for-who">If you're a job seeker</p>
+          <h2 id="seek-h">Looking for a job in KL or Penang?</h2>
+          <p>Send me your resume and I'll match you with suitable roles.</p>
+        </div>
+        <a class="btn btn-line" href="https://wa.me/60173155097?text=Hi%20Kar%20Wei%2C%20I%27m%20looking%20for%20a%20job%20in%20KL%20or%20Penang.%20I%27d%20like%20to%20send%20my%20resume." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Send my resume</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="cta-h">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <h2 id="cta-h">Have a role to fill? <span class="say">Let's talk.</span></h2>
+          <a class="btn btn-wa" href="https://wa.me/60173155097?text=Hi%20Kar%20Wei%2C%20I%27d%20like%20to%20discuss%20a%20hiring%20need." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp me</a>
+        </div>
+        <dl class="ways">
+          <div class="way"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-wa"/></svg></span><div><dt>WhatsApp</dt><dd>+60 17-315 5097</dd></div><span class="act"><button class="copy" type="button" data-copy="+60173155097">Copy number</button></span></div>
+          <div class="way"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-mail"/></svg></span><div><dt>Email</dt><dd>karwei.hor@nalagroups.com</dd></div><span class="act"><button class="copy" type="button" data-copy="karwei.hor@nalagroups.com">Copy email</button></span></div>
+          <div class="way"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-in"/></svg></span><div><dt>LinkedIn</dt><dd>Hor Kar Wei</dd></div><span class="act"><a class="go" href="https://www.linkedin.com/in/hor-kar-wei-2b5b47241/" target="_blank" rel="noopener">View profile</a></span></div>
+          <div class="way"><span class="tile" aria-hidden="true"><svg class="ic"><use href="#i-globe"/></svg></span><div><dt>Company</dt><dd>nalagroups.com</dd></div><span class="act"><a class="go" href="https://www.nalagroups.com" target="_blank" rel="noopener">Visit website</a></span></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+  <footer>
+    <span>Hor Kar Wei, Recruitment Consultant at Nala Groups</span>
+    <span>Hiring in Penang and Kuala Lumpur</span>
+  </footer>
+</div>
+
+<script>
+/* scroll reveal: added effect only, content stays where it is */
+(function () {
+  var items = document.querySelectorAll('.head, .about-body, .band .wrap > div, .figures li, .promise, .service, .steps li, .seekers, .contact-card');
+  if (!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  items.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = (i % 4) * 90 + 'ms'; });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { var t = e.target; t.classList.add('in'); io.unobserve(t); setTimeout(function () { t.style.transitionDelay = ''; }, 1200); } });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  items.forEach(function (el) { io.observe(el); });
+})();
+
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy'), label = btn.textContent;
+    function done(msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = label; }, 1800); }
+    function selectFallback() {
+      var val = btn.closest('.way').querySelector('dd');
+      var r = document.createRange(); r.selectNodeContents(val);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      done('Selected, press Ctrl+C');
+    }
+    try { navigator.clipboard.writeText(text).then(function () { done('Copied'); }, selectFallback); }
+    catch (e) { selectFallback(); }
+  });
+});
+</script>
+</body>
+</html>
